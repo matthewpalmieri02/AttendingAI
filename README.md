@@ -4,7 +4,7 @@
 **Size:** ~28MB (lite) | ~163MB (with neural embeddings)   
 **Anki Version:** 25.02.6+ (Python 3.9)   
 
-##Requires a Local or Cloud-Based LLM (Recommended: Ollama)   
+Requires a Local or Cloud-Based LLM (Recommended: Ollama)   
 ---
 
 ## What is AttendingAI?
